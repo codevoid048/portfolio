@@ -3,6 +3,11 @@ import { cn } from "@/lib/utils"
 
 const projects = [
   {
+    title: "Rydvu",
+    description: "Architecting a production ride-hailing platform as a NestJS microservices monorepo (16 services) deployed on AWS EKS via Helm and ArgoCD, with Terraform-managed infrastructure. Event-driven communication over RabbitMQ with consumer retry/DLQ patterns and KEDA autoscaling, H3-based driver matching, Stripe Connect payouts, and a real-time WebSocket gateway for live location and trip state.",
+    tags: ["NestJS", "PostgreSQL", "RabbitMQ", "Redis", "EKS", "Helm", "ArgoCD", "Terraform"],
+  },
+  {
     title: "CodeQuest",
     description: "Designed and implemented a daily Problem of the Day (POTD) platform that delivers curated coding challenges and tracks user performance through personal profiles and real-time leaderboards. Engineered the profile linkage and automated synchronization of user statistics across Leetcode, Codeforces, GFG, and CodeChef, which eliminated 95% of manual profile updates.",
     tags: ["React", "TypeScript", "Node.js", "Express", "MongoDB", "Redis", "Docker"],

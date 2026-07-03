@@ -24,28 +24,30 @@ const jsonLdPerson = {
   "name": "William Keri",
   "url": "https://williamkeri.com",
   "image": "https://williamkeri.com/logo.webp",
-  "jobTitle": ["Software Engineer", "Full Stack Developer", "Software Engineer", "ML Engineer"],
-  "description": "Software Engineer, Full Stack Developer, Competitive Programmer, and Machine Learning Enthusiast",
+  "jobTitle": ["Software Engineer", "SDE", "Full Stack Developer"],
+  "description": "SDE I at CoComply AI building enterprise compliance solutions. Full Stack Developer and Competitive Programmer.",
   "knowsAbout": [
     // Languages
     "C", "C++", "Python", "Java", "JavaScript", "TypeScript",
     // Technologies & Frameworks
-    "React", "Next.js", "Express.js", "Node.js", "FastAPI", "LangChain", "LlamaIndex", "FAISS",
+    "React", "Next.js", "Express.js", "Node.js", "FastAPI", "Django", "LangChain", "LangGraph",
     // Databases
-    "MongoDB", "MySQL", "PostgreSQL", "Redis", "ChromaDB",
+    "MongoDB", "PostgreSQL", "Redis",
     // Tools & Cloud
-    "Git", "Docker", "Linux", "AWS Lambda", "AWS S3", "CloudWatch", "CloudFormation", "Cloudflare",
-    "Kubernetes", "Terraform", "Grafana", "Prometheus",
+    "Git", "Docker", "AWS", "AWS Lambda", "AWS S3", "AWS EKS", "Cloudflare",
+    "Kubernetes", "Terraform", "Helm", "RabbitMQ",
     // Protocols & Messaging
-    "gRPC", "Kafka", "WebSockets",
+    "Kafka", "WebSockets",
     // Domains
-    "Full Stack Development", "Machine Learning", "Competitive Programming", 
-    "Data Structures", "Algorithms", "Web Development", "AI/RAG Applications"
+    "Full Stack Development", "Competitive Programming",
+    "Data Structures", "Algorithms", "Web Development", "AI/RAG Applications", "Compliance Automation"
   ],
   "sameAs": [
     "https://linkedin.com/in/codevoid",
     "https://github.com/codevoid048",
     "https://x.com/code__void",
+    "https://leetcode.com/u/code__void",
+    "https://codeforces.com/profile/code__void",
   ]
 }
 
@@ -54,7 +56,7 @@ const jsonLdWebSite = {
   "@type": "WebSite",
   "name": "William Keri Portfolio",
   "url": "https://williamkeri.com",
-  "description": "Personal portfolio website of William Keri, Software Engineer, Full Stack Developer, Competitive Programmer, and Machine Learning Enthusiast",
+  "description": "Personal portfolio website of William Keri, SDE I at CoComply AI, Full Stack Developer, and Competitive Programmer",
   "author": {
     "@type": "Person",
     "name": "William Keri",
@@ -104,7 +106,7 @@ export const metadata: Metadata = {
     default: "William Keri | Software Engineer",
     template: "%s | William Keri"
   },
-  description: "Personal portfolio of William Keri - Software Engineer, Full Stack Developer, Competitive Programmer, and Machine Learning Enthusiast. Explore projects, skills, and work experience.",
+  description: "Personal portfolio of William Keri - SDE I at CoComply AI, Full Stack Developer, and Competitive Programmer. Explore projects, skills, and work experience.",
   alternates: {
     canonical: "https://williamkeri.com",
   },
@@ -161,7 +163,7 @@ export const metadata: Metadata = {
     url: "https://williamkeri.com",
     siteName: "William Keri Portfolio",
     title: "William Keri | Software Engineer",
-    description: "Software Engineer, Full Stack Developer, Competitive Programmer, and ML Enthusiast. Explore my projects, skills, and work experience.",
+    description: "SDE I at CoComply AI, Full Stack Developer, and Competitive Programmer. Explore my projects, skills, and work experience.",
     images: [
       {
         url: "https://williamkeri.com/logo.webp",
@@ -176,7 +178,7 @@ export const metadata: Metadata = {
     site: "@code__void",
     creator: "@code__void",
     title: "William Keri | Software Engineer",
-    description: "Software Engineer, Full Stack Developer, Competitive Programmer, and ML Enthusiast. Explore my projects, skills, and work experience.",
+    description: "SDE I at CoComply AI, Full Stack Developer, and Competitive Programmer. Explore my projects, skills, and work experience.",
     images: {
       url: "https://williamkeri.com/logo.webp",
       alt: "William Keri - Software Engineer",

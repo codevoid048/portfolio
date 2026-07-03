@@ -3,19 +3,19 @@ import { cn } from "@/lib/utils"
 const skillCategories = [
   {
     name: "Languages",
-    skills: ["C++", "Python", "JavaScript", "TypeScript", "SQL"]
+    skills: ["C", "C++", "Python", "Java", "JavaScript", "TypeScript"]
   },
   {
-    name: "Frontend",
-    skills: ["React", "Next.js", "Tailwind CSS", "Framer Motion"]
+    name: "Frameworks",
+    skills: ["React", "Next.js", "shadcn/ui", "Node.js", "Express", "FastAPI", "Django", "LangChain", "LangGraph"]
   },
   {
-    name: "Backend",
-    skills: ["Node.js", "FastAPI", "Express", "PostgreSQL", "Redis"]
+    name: "Databases",
+    skills: ["MongoDB", "PostgreSQL", "Redis"]
   },
   {
-    name: "DevOps & Cloud",
-    skills: ["AWS", "Docker", "Git", "Cloudflare"]
+    name: "Cloud & Tools",
+    skills: ["Docker", "AWS", "Cloudflare", "RabbitMQ", "Terraform", "Helm"]
   }
 ]
 

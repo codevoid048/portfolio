@@ -10,25 +10,32 @@ type Experience = {
 
 const experiences: Experience[] = [
   {
+    role: "SDE I",
+    company: "CoComply AI",
+    period: "Jun 2026 - Present",
+    type: "Full-time",
+    summary: "Design and deliver enterprise compliance and governance solutions for leading international banking clients. Develop AI-powered compliance automation through intelligent document analysis, classification, and workflow automation. Lead development of the Data Quality Engine (DQE), enabling enterprise clients to automate data quality validation and governance within their own cloud environments.",
+  },
+  {
     role: "SDE Intern",
     company: "CoComply AI",
-    period: "Nov 2025 - Present",
+    period: "Nov 2025 - Jun 2026",
     type: "Internship",
-    summary: "Built compliance and workflow automation tools for international banking clients using Django, Next.js, and LLM-powered features. Developed internal dashboards that reduced manual compliance review time for banking operations. Collaborated with cross-functional teams across time zones to deliver enterprise-grade features under tight regulatory requirements.",
+    summary: "Built compliance workflows used across 2 banking clients using Django, Next.js, and LLM-powered features, including internal dashboards that reduced manual compliance review time for banking operations. Collaborated with cross-functional teams across time zones to deliver enterprise-grade features under tight regulatory requirements.",
   },
   {
     role: "Full Stack Developer Intern",
     company: "LabFox.Studio",
     period: "Jul 2025 - Nov 2025",
     type: "Internship",
-    summary: "Contributed to backend architecture leveraging FastAPI, Kafka and LangGraph to power RAG features. Developed comprehensive APIs to integrate data from open-source DataHub SDKs, REST OpenAPIs, and GraphQL endpoints, resulting in a 30-40% improvement in API response times. Implemented scalable dataset processing pipelines through strategic chunking and optimized retrieval workflows.",
+    summary: "Contributed to backend architecture leveraging FastAPI, Kafka and LangGraph to power RAG features. Built FastAPI services integrating REST, GraphQL and DataHub SDKs, improving API response times by 30–40%. Implemented scalable dataset processing pipelines through strategic chunking and optimized retrieval workflows.",
   },
   {
     role: "Freelance Full Stack Developer",
     company: "Self-Employed",
     period: "Jul 2025 - Present",
     type: "Freelance",
-    summary: "Delivered 3 client projects end-to-end across e-commerce and business presence verticals, managing the full project lifecycle from requirements gathering to deployment. All delivered projects remain in active production with ongoing support and client referrals driving 50% of new engagements.",
+    summary: "Delivered 3+ production applications for startups across e-commerce, SaaS and business platforms, owning architecture, development and deployment.",
   },
 ]
 

@@ -29,8 +29,8 @@ const STATIC_PROFILES: Record<ProfileKey, ProfileCardData> = {
     handle: "codevoid048",
     profileUrl: "https://github.com/codevoid048",
     previewLabel: "GitHub Profile Preview",
-    followers: "15",
-    following: "15",
+    followers: "19",
+    following: "14",
     stats: [
       { label: "Repositories", value: "40+" },
       { label: "Contributions", value: "1600+" },
@@ -46,7 +46,7 @@ const STATIC_PROFILES: Record<ProfileKey, ProfileCardData> = {
     previewLabel: "LinkedIn Profile Preview",
     connections: "1700+",
     stats: [
-      { label: "Role", value: "SDE Intern" },
+      { label: "Role", value: "SDE I" },
       { label: "Works At", value: "CoComply AI" },
       { label: "Community", value: "Coding Club Lead" },
     ],
@@ -141,7 +141,7 @@ export default function Intro({ className }: { className?: string }) {
           </h1>
           <div className="flex items-center gap-2 text-muted-foreground">
             <span className="text-sm font-medium">
-              SDE Intern @ CoComply AI
+              SDE I @ CoComply AI
             </span>
           </div>
 
@@ -198,11 +198,14 @@ export default function Intro({ className }: { className?: string }) {
               className="space-y-4 max-w-lg"
             >
               <p className="text-base text-muted-foreground leading-7">
-                B.Tech CS student at SRKR Engineering College (CGPA: 8.08). SDE
-                Intern at CoComply AI building compliance automation tools.
-                Pupil on Codeforces (1350+), top performer on CodeChef, and 4th
-                rank on GeeksforGeeks among 3000+ students. Technical Lead at
-                SRKR Coding Club and Manager of CodeQuest POTD platform.
+                SDE I at CoComply AI, building enterprise compliance and governance
+                solutions for international banking clients — from AI-powered document
+                automation and workflow tooling to the Data Quality Engine for
+                in-cloud data validation. Architecting Rydvu, a production
+                ride-hailing platform on AWS EKS with NestJS microservices and
+                event-driven infrastructure. Full-stack background across Django,
+                Next.js, FastAPI, and LangGraph, with 3+ production apps delivered
+                end-to-end for startup clients.
               </p>
             </motion.div>
           )}
