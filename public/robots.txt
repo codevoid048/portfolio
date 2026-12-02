@@ -4,11 +4,6 @@
 User-agent: *
 Allow: /
 
-# Prevent crawling of internal assets
-User-agent: *
-Disallow: /_next/
-Disallow: /api/
-
 # Sitemap location
 Sitemap: https://williamkeri.com/sitemap.xml
 

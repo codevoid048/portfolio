@@ -3,6 +3,11 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --font-sans: "Outfit Variable";
+  --font-mono: "JetBrains Mono Variable";
+}
+
 @layer base {
   :root {
     /* Light mode colors */

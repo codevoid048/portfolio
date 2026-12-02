@@ -1,5 +1,3 @@
-"use client"
-
 import { useState, useEffect, useRef } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { User, Code, Briefcase, Mail, Folder, Sun, Moon } from "lucide-react"

@@ -5,7 +5,7 @@ import Footer from "@/components/sections/footer"
 import Intro from "@/components/sections/intro"
 import WorkExperience from "@/components/sections/work-experience"
 
-export default function Home() {
+export default function App() {
   return (
     <main className="min-h-screen relative">
       <div className="max-w-2xl mx-auto px-6 py-24 space-y-20">
