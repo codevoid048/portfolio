@@ -13,23 +13,33 @@ const experiences: Experience[] = [
   {
     role: "SDE I",
     company: "CoComply AI",
-    period: "Jun 2026 - Present",
+    period: "Mar 2026 - Present",
     type: "Full-time",
     highlights: [
-      "Design and deliver enterprise compliance and governance solutions for international banking clients.",
-      "Develop AI-powered compliance automation through document analysis, classification, and workflow automation.",
-      "Lead development of the Data Quality Engine (DQE) for in-cloud data validation and governance.",
+      "Main developer of a Go data worker that runs data quality, catalog and lineage jobs inside the client's own environment and reports results over gRPC.",
+      "Built its data quality engine: file checks with DuckDB on S3, Azure Blob, GCS and SMB shares, and SQL checks on SQL Server, PostgreSQL, BigQuery, Databricks and Microsoft Fabric.",
+      "Built the workflow orchestration service in the Django and PostgreSQL backend, with versioned workflows, triggers and human approval steps.",
+      "Designed the worker to keep its results through restarts and network loss, using an encrypted local queue, and packaged it for Linux, containers and Windows with signed updates.",
     ],
   },
   {
     role: "SDE Intern",
     company: "CoComply AI",
-    period: "Nov 2025 - Jun 2026",
+    period: "Nov 2025 - Mar 2026",
     type: "Internship",
     highlights: [
-      "Built compliance workflows across 2 banking clients using Django, Next.js, and LLM-powered features.",
-      "Delivered internal dashboards that reduced manual compliance review time for banking operations.",
-      "Collaborated with cross-functional teams across time zones under tight regulatory requirements.",
+      "Built compliance features for banking clients with Django and Next.js: policy versioning, role-based permissions and internal review dashboards.",
+      "Built global search across assets, policies and controls with Typesense.",
+    ],
+  },
+  {
+    role: "Founding Engineer",
+    company: "Rydvu",
+    period: "Dec 2025 - Present",
+    type: "Freelance",
+    highlights: [
+      "Lead backend and infrastructure in a team of 3 building a ride-hailing platform.",
+      "Run the full AWS setup: 18 services on EKS, staging and production in Terraform, deployments with Helm and ArgoCD, and monitoring with Prometheus and Grafana.",
     ],
   },
   {
@@ -38,9 +48,8 @@ const experiences: Experience[] = [
     period: "Jul 2025 - Nov 2025",
     type: "Internship",
     highlights: [
-      "Contributed to backend architecture with FastAPI, Kafka, and LangGraph for RAG features.",
-      "Built FastAPI services integrating REST, GraphQL, and DataHub SDKs, improving response times by 30–40%.",
-      "Implemented scalable dataset processing pipelines with strategic chunking and optimized retrieval.",
+      "Built FastAPI services integrating REST, GraphQL and DataHub SDKs.",
+      "Built dataset chunking and retrieval pipelines for RAG on an existing Kafka and LangGraph backend.",
     ],
   },
   {
@@ -49,7 +58,7 @@ const experiences: Experience[] = [
     period: "Jul 2025 - Present",
     type: "Freelance",
     highlights: [
-      "Delivered 3+ production applications for startups across e-commerce, SaaS, and business platforms.",
+      "Delivered 2 online stores for small businesses, from requirements to launch, with payment and shipping integrations.",
     ],
   },
 ]

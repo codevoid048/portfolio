@@ -4,14 +4,14 @@
 @tailwind utilities;
 
 :root {
-  --font-sans: "Outfit Variable";
-  --font-mono: "JetBrains Mono Variable";
+  --font-sans: "Geist Variable";
+  --font-mono: "Geist Mono Variable";
 }
 
 @layer base {
   :root {
     /* Light mode colors */
-    --background: 0 0% 90%;
+    --background: 0 0% 98%;
     --foreground: 240 10% 3.9%;
     --card: 0 0% 100%;
     --card-foreground: 240 10% 3.9%;
@@ -22,12 +22,12 @@
     --secondary: 240 4.8% 95.9%;
     --secondary-foreground: 240 5.9% 10%;
     --muted: 240 4.8% 95.9%;
-    --muted-foreground: 240 3.8% 46.1%;
+    --muted-foreground: 240 5% 36%;
     --accent: 240 4.8% 80%;
     --accent-foreground: 240 5.9% 10%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 240 5.9% 75%;
+    --border: 240 6% 86%;
     --input: 240 5.9% 90%;
     --ring: 262.1 83.3% 57.8%;
     --radius: 0.5rem;
@@ -136,6 +136,74 @@
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* Project stories: a panel on the right. Full screen on phones, a drawer on
+   tablets, and beside the page from 1240px (see story-panel.tsx). */
+.story-panel {
+  --panel-width: 100vw;
+  position: fixed;
+  inset: 0 0 0 auto;
+  z-index: 50;
+  width: var(--panel-width);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  color: hsl(var(--card-foreground));
+  background: hsl(var(--card));
+  border-left: 1px solid hsl(var(--border));
+  transform: translateX(100%);
+}
+
+.story-panel[open] {
+  transform: none;
+}
+
+.story-panel::backdrop {
+  background: rgb(0 0 0 / 0.5);
+}
+
+html:has(.story-panel:modal) {
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .story-panel {
+    --panel-width: 520px;
+  }
+}
+
+@media (min-width: 1240px) {
+  body:has(.story-panel[open]) main {
+    padding-right: 520px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main {
+    transition: padding-right 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .story-panel {
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), display 0.4s allow-discrete,
+      overlay 0.4s allow-discrete;
+  }
+
+  @starting-style {
+    .story-panel[open] {
+      transform: translateX(100%);
+    }
+  }
+}
+
+/* Theme switch: theme-toggle.tsx animates the new theme in from the button */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
 }
 
 /* Scrollbar styling */
